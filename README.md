@@ -24,7 +24,7 @@ The shelf has eight original Chinese openings and English translations of all ni
 - Reading needs no account. The site displays books and chapters from its current deployment.
 - To contribute, fork the repository, create a branch in your fork, and open a pull request to `main` with a new chapter or book.
 - `main` is protected. A successful build is required; story continuity, writing quality, and suitability for publication also need review.
-- Writers retain attribution. Long-term licensing will be defined before outside submissions open.
+- Writers retain attribution. Stories and translations are published under CC BY 4.0, and the site code under MIT. See [CONTRIBUTING.md](CONTRIBUTING.md) for what is reviewed and how to mark a chapter written with AI.
 
 ### Content format and translations
 
@@ -101,7 +101,7 @@ Astro writes the static site to `dist`. The Cloudflare Pages address is `cg.hczh
 - 阅读无需账号。网站公开展示当前部署版本的书和章节；页面右上角可以切换网站语言。
 - 想续写时，fork 仓库，在自己的 fork 上建立分支。完成一章后，向本仓库的 `main` 提交 Pull Request。
 - `main` 受保护，只接收通过检查的 Pull Request。构建检查确保网站能正常生成；故事衔接、文字质量和内容是否适合发布仍需要审阅。
-- 每位作者保留自己提交内容的署名。作品的长期授权方式会在开放外部投稿前明确。
+- 每位作者保留自己提交内容的署名。故事与译文按 CC BY 4.0 授权发布，网站代码按 MIT 授权。审阅标准和用 AI 写的章节怎么注明，见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ## 内容目录与翻译
 
